@@ -28,6 +28,19 @@ Download `dockrows-linux-x64` from [Releases](https://github.com/borean-dev/dock
 }
 ```
 
+
+### MCP Server via Official OCI Image (Docker / GHCR)
+```json
+{
+  "mcpServers": {
+    "dockrows": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "ghcr.io/borean-dev/dockrows:1.0.0"]
+    }
+  }
+}
+```
+
 ## Hosted Warehouse Workspaces & API
 Need saved supplier templates and high-volume receiving API quotas (200 to 2,500+ pages/month)? Visit **https://dockrows.borean.dev** (`support@borean.dev`).
 
