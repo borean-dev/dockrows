@@ -11,8 +11,9 @@
   },
   "packages": [
     {
-      "registryType": "oci",
-      "identifier": "ghcr.io/borean-dev/dockrows:1.0.0",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/borean-dev/dockrows/releases/download/v1.0.0/dockrows-1.0.0.mcpb",
+      "fileSha256": "d85ad94d1fc149e502a3fa61e43fc7c5005bdc7a81a16e9189a07e9797064202",
       "transport": {
         "type": "stdio"
       }
