@@ -44,5 +44,11 @@ Download `dockrows-linux-x64` from [Releases](https://github.com/borean-dev/dock
 ## Hosted Warehouse Workspaces & API
 Need saved supplier templates and high-volume receiving API quotas (200 to 2,500+ pages/month)? Visit **https://dockrows.borean.dev** (`support@borean.dev`).
 
+### Glama MCP Directory
+
+[![DockRows MCP server](https://glama.ai/mcp/servers/borean-dev/dockrows/badges/score.svg)](https://glama.ai/mcp/servers/borean-dev/dockrows)
+
+View [DockRows on Glama](https://glama.ai/mcp/servers/borean-dev/dockrows) to browse available tools, check its quality score, or test the server online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## License
 MIT — Copyright (c) 2026 [Borea](https://borean.dev).
